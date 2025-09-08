@@ -1,5 +1,5 @@
 const countdown = () => {
-  const travelDate = new Date("2025-06-12T00:00:00");
+  const travelDate = new Date("2025-12-12T00:00:00");
   const now = new Date();
   const diff = travelDate - now;
 
